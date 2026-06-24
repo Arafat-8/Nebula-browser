@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Nebulous ring/glow -->
+    <path
+        android:pathData="M54,54m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#3338BDF8"
+        android:fillColor="#00000000" />
+
+    <!-- Planet / Core Globe -->
+    <path
+        android:pathData="M54,54m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="34"
+                android:startY="34"
+                android:endX="74"
+                android:endY="74"
+                android:type="linear">
+                <item android:color="#06B6D4" android:offset="0.0" />
+                <item android:color="#8B5CF6" android:offset="0.5" />
+                <item android:color="#EC4899" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Globe Grid Lines (Horizontal Latitude) -->
+    <path
+        android:pathData="M35.5,47.5h37M34,54h40M35.5,60.5h37"
+        android:strokeWidth="1.2"
+        android:strokeColor="#50FFFFFF"
+        android:fillColor="#00000000" />
+
+    <!-- Globe Grid Lines (Vertical Longitude) -->
+    <path
+        android:pathData="M54,34v40 M46,35.5c4,6 4,11 0,17c4,6 4,11 0,17 M62,35.5c-4,6 -4,11 0,17c-4,6 -4,11 0,17"
+        android:strokeWidth="1.2"
+        android:strokeColor="#50FFFFFF"
+        android:fillColor="#00000000" />
+
+    <!-- Elegant Orbit Ring 1 (Diagonal / Internet Vibe) -->
+    <path
+        android:pathData="M24,64 C20,54 34,34 54,34 C74,34 88,54 84,64 C80,74 66,74 54,74 C42,74 28,74 24,64 Z"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="24"
+                android:startY="34"
+                android:endX="84"
+                android:endY="74"
+                android:type="linear">
+                <item android:color="#38BDF8" android:offset="0.0" />
+                <item android:color="#F43F5E" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Elegant Orbit Ring 2 (Counter-Diagonal) -->
+    <path
+        android:pathData="M84,44 C88,54 74,74 54,74 C34,74 20,54 24,44 C28,34 42,34 54,34 C66,34 80,34 84,44 Z"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="84"
+                android:startY="34"
+                android:endX="24"
+                android:endY="74"
+                android:type="linear">
+                <item android:color="#EC4899" android:offset="0.0" />
+                <item android:color="#8B5CF6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Star/Particle Sparkles -->
+    <path
+        android:pathData="M28,24l1,2l2,1l-2,1l-1,2l-1,-2l-2,-1l2,-1z M80,82l1,2l2,1l-2,1l-1,2l-1,-2l-2,-1l2,-1z M85,25l1.5,3l3,1.5l-3,1.5l-1.5,3l-1.5,-3l-3,-1.5l3,-1.5z"
+        android:fillColor="#E2E8F0" />
+</vector>

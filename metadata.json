@@ -1,0 +1,6 @@
+{
+  "name": "NEBULA",
+  "description": "Secure, edge-to-edge, multi-grid mobile browser with advanced ad-blocking, tab persistence, and glowing minimalist UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
